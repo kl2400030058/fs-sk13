@@ -1,0 +1,5 @@
+Example .env file (frontend)
+
+REACT_APP_API_URL=http://localhost:8080
+
+Use your deployed backend URL for production.
